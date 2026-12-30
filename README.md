@@ -27,8 +27,6 @@
 | 05 | 🔶 十二面体 | 图印工坊 PicMark Studio | [/picmark-studio](https://xanthanl.github.io/picmark-studio/) |
 | 06 | 💍 环体 | 树言·旅记 | [game-lab/shuyan-travel](https://xanthanl.github.io/game-lab/shuyan-travel/) |
 | 07 | 🔵 球体 | Electric Mirage 专辑 | [game-lab/XanthanLMusic](https://xanthanl.github.io/game-lab/XanthanLMusic/dist/) |
-| 08 | 🔸 八面体 | 弦诵 XianSong（Android 阅读器） | [Releases 下载 APK](https://github.com/XanthanL/XianSong/releases) |
-| 09 | 📦 立方体 | Photoria · Backrooms Camera（Android 滤镜相机） | [Releases 下载 APK](https://github.com/XanthanL/backrooms-camera/releases) |
 
 ## 🛠️ 技术栈
 
